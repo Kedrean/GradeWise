@@ -11,7 +11,7 @@ export default defineConfig({
       provider: 'v8',
       reporter: ['text', 'lcov'],
       reportsDirectory: './coverage',
-      include: ['src/gradeCalculator.js'],
+      include: ['src/App.jsx', 'src/gradeCalculator.js'],
     },
   },
 });
