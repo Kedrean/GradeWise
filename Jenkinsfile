@@ -82,7 +82,7 @@ pipeline {
                 branch 'main'
             }
             steps {
-                sh 'tar -czf react-app-${BUILD_NUMBER}.tar.gz Dockerfile dist .'
+                sh 'tar -czf react-app-${BUILD_NUMBER}.tar.gz Dockerfile dist'
 
                 archiveArtifacts artifacts: 'react-app-*.tar.gz',
                                  fingerprint: true
