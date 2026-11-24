@@ -23,3 +23,7 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Visual Studio workspace files
+.vs/
+**/.vs/
