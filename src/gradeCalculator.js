@@ -55,3 +55,11 @@ export function calculateFinalGrade(components, scale = DEFAULT_GRADE_SCALE) {
   const percentage = calculateWeightedPercentage(components);
   return { percentage, ...convertPercentageToGrade(percentage, scale) };
 }
+
+export function demonstrateCoverageFailure(value) {
+  if (value > 0 && value < 100) {
+    return true;
+  }
+
+  return false;
+}
