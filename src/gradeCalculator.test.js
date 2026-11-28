@@ -142,4 +142,11 @@ describe('grade calculator', () => {
       remark: 'Passed'
     });
   });
+
+  // Intentional fail test
+  describe('CI Failure Demonstration', () => {
+    it('should intentionally fail for the recovery demonstration', () => {
+        expect(true).toBe(false);
+    });
+  });
 });
