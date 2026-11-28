@@ -56,30 +56,164 @@ export function calculateFinalGrade(components, scale = DEFAULT_GRADE_SCALE) {
   return { percentage, ...convertPercentageToGrade(percentage, scale) };
 }
 
-export function demonstrateCoverageFailure(value) {
-  if (value > 0 && value < 100) {
-    return true;
-  }
+/*
+ * TEMPORARY LEGACY CODE
+ * Used exclusively for the SonarQube Quality Gate failure demonstration.
+ * This section is not part of the GradeWise application.
+ */
 
+// Unused configuration values
+const LEGACY_API_URL = 'https://legacy.example.com/api';
+const LEGACY_TIMEOUT = 5000;
+const LEGACY_RETRY_LIMIT = 10;
+const LEGACY_CACHE_ENABLED = true;
+const LEGACY_DEBUG_MODE = false;
+const LEGACY_VERSION = '0.4.2';
+const LEGACY_MAX_USERS = 500;
+const LEGACY_MIN_BALANCE = 100;
+const LEGACY_DEFAULT_ROLE = 'guest';
+const LEGACY_SESSION_KEY = 'legacy-session';
+
+// Unused data collections
+const legacyUsers = [];
+const legacyTransactions = [];
+const legacyMessages = [];
+const legacyNotifications = [];
+const legacyProducts = [];
+const legacyPermissions = {};
+const legacySettings = {};
+const legacyCache = new Map();
+
+// Unused variables
+let legacyCounter = 0;
+let legacyStatus = 'inactive';
+let legacyInitialized = false;
+let legacyConnection = null;
+let legacyResponse = undefined;
+let legacyError = null;
+
+// Unrelated legacy validation functions
+export function legacyValidateUser(a, b, c, d) {
+  if (a && b && c && d) return true;
   return false;
 }
 
-export function demoCheck09(a, b, c) {
-  if (a !== undefined && b !== undefined && c !== undefined) return true;
+export function legacyValidateAccount(a, b, c, d) {
+  if (a || b || c || d) return true;
   return false;
 }
 
-export function demoCheck10(a, b, c) {
-  if (a <= 100 && b <= 100 && c <= 100) return true;
+export function legacyCheckPermissions(a, b, c, d) {
+  if (a && !b && c && !d) return true;
   return false;
 }
 
-export function demoCheck11(a, b, c) {
-  if (a > 0 || b > 0 || c > 0) return true;
+export function legacyCheckSession(a, b, c, d) {
+  if (a !== null && b !== null && c !== null && d !== null) return true;
   return false;
 }
 
-export function demoCheck12(a, b, c) {
-  if (a !== false && b !== false && c !== false) return true;
+export function legacyVerifyPayment(a, b, c, d) {
+  if (a > 0 && b > 0 && c > 0 && d > 0) return true;
   return false;
+}
+
+export function legacyCheckInventory(a, b, c, d) {
+  if (a < 10 || b < 10 || c < 10 || d < 10) return true;
+  return false;
+}
+
+export function legacyValidateEmail(a, b, c, d) {
+  if (a.includes('@') && b.includes('.') && c.length > 0 && d.length > 0) return true;
+  return false;
+}
+
+export function legacyCheckConnection(a, b, c, d) {
+  if (a === true || b === true || c === true || d === true) return true;
+  return false;
+}
+
+export function legacyCheckSubscription(a, b, c, d) {
+  if (a >= 1 && b >= 1 && c >= 1 && d >= 1) return true;
+  return false;
+}
+
+export function legacyCheckDiscount(a, b, c, d) {
+  if (a <= 50 || b <= 50 || c <= 50 || d <= 50) return true;
+  return false;
+}
+
+export function legacyCheckServer(a, b, c, d) {
+  if (a !== undefined && b !== undefined && c !== undefined && d !== undefined) return true;
+  return false;
+}
+
+export function legacyCheckCache(a, b, c, d) {
+  if (a === 'ready' && b === 'ready' && c === 'ready' && d === 'ready') return true;
+  return false;
+}
+
+export function legacyCheckNotifications(a, b, c, d) {
+  if (a || !b || c || !d) return true;
+  return false;
+}
+
+export function legacyCheckAccess(a, b, c, d) {
+  if (a === 'admin' && b === true && c === true && d === true) return true;
+  return false;
+}
+
+export function legacyCheckOrders(a, b, c, d) {
+  if (a > 100 || b > 100 || c > 100 || d > 100) return true;
+  return false;
+}
+
+export function legacyCheckDatabase(a, b, c, d) {
+  if (a && b && !c && !d) return true;
+  return false;
+}
+
+export function legacyCheckMessages(a, b, c, d) {
+  if (a.length > 0 && b.length > 0 && c.length > 0 && d.length > 0) return true;
+  return false;
+}
+
+export function legacyCheckFiles(a, b, c, d) {
+  if (a.endsWith('.json') || b.endsWith('.json') || c.endsWith('.json') || d.endsWith('.json')) return true;
+  return false;
+}
+
+export function legacyCheckSecurity(a, b, c, d) {
+  if (a === true && b === true && c === false && d === false) return true;
+  return false;
+}
+
+export function legacyCheckReports(a, b, c, d) {
+  if (a >= 80 && b >= 80 && c >= 80 && d >= 80) return true;
+  return false;
+}
+
+export function legacyCheckGateway(a, b, c, d) {
+  if (a === 'online' || b === 'online' || c === 'online' || d === 'online') return true;
+  return false;
+}
+
+export function legacyCheckShipping(a, b, c, d) {
+  if (a !== null || b !== null || c !== null || d !== null) return true;
+  return false;
+}
+
+export function legacyCheckLogs(a, b, c, d) {
+  if (a > 0 && b < 100 && c !== null && d !== undefined) return true;
+  return false;
+}
+
+export function legacyCheckBackup(a, b, c, d) {
+  if (a === 'complete' && b === 'complete' && c === 'complete' && d === 'complete') return true;
+  return false;
+}
+
+export function legacyCheckMaintenance(a, b, c, d) {
+  if (a || b || c || d) return false;
+  return true;
 }
