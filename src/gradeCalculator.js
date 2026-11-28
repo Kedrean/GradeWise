@@ -63,3 +63,23 @@ export function demonstrateCoverageFailure(value) {
 
   return false;
 }
+
+export function demoCheck09(a, b, c) {
+  if (a !== undefined && b !== undefined && c !== undefined) return true;
+  return false;
+}
+
+export function demoCheck10(a, b, c) {
+  if (a <= 100 && b <= 100 && c <= 100) return true;
+  return false;
+}
+
+export function demoCheck11(a, b, c) {
+  if (a > 0 || b > 0 || c > 0) return true;
+  return false;
+}
+
+export function demoCheck12(a, b, c) {
+  if (a !== false && b !== false && c !== false) return true;
+  return false;
+}
